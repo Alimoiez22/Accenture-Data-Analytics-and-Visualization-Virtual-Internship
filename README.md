@@ -1,64 +1,47 @@
-Accenture-Data-Analytics-and-Visualization-Virtual-Internship
-Certificate:
+# Accenture Data Analytics and Visualization Job Simulation
 
-Task - 1
-Project Understanding:
-A data analyst sits between the business and the data.
+A virtual job simulation by Accenture on Forage, completed in May 2025 ([certificate](CERTIFICATE.pdf)). It is a self-paced course with a fictional client, not employment.
 
-One of Accenture’s Managing Directors, Mae Mulligan, is the client lead for Social Buzz.
-She has reviewed the brief provided by Social Buzz and has assembled a diverse team of Accenture experts to deliver the project.
-Mae has scheduled a project kick off call with the internal Accenture project team for tomorrow morning.
-About Client : Social Buzz
-Task for Accenture :
-Client's Problem that Accenture is tasked to address : The client has reached a massive scale within recent years and does not have the resources internally to handle it.
-Three requirements that Accenture is tasked to fulfill : Audit of big data practice, recommendations for IPO, analysis of popular content
-Accenture Project Team :
+## The task
 
+Social Buzz, a fictional social media company, wants to know its **five most popular content categories**. Popularity is the sum of the reaction scores in each category.
 
-Task for Data Analyst :
-Analysis of sample data sets with visualizations to understand the popularity of different content categories.
+## Result
 
-In short, the client wanted to see “An analysis of their content categories showing the top 5 categories with the largest popularity”.
+From the [cleaned workbook](Cleaned%20Dataset%20%281%29.xlsx), which holds 940 reactions from June 2020 to June 2021 in 16 categories:
 
-Task - 2
-Often you won’t need all these datasets to find what you’re looking for.
-So, the first step is to use this data model to identify which datasets will be required to answer your business question - which is to to figure out the top 5 categories with the largest popularity.
-After Analysis we got data sets needed to complete analysis:
-Reaction Score(score is used to quantified the popularity)
-Content ID
-Reaction Types
-Content type
-Category
-Data Cleaning:
-Clean the data by:
-removing rows that have values which are missing,
-changing the data type of some values within a column, and
-removing columns which are not relevant to this task.
-Think about how each column might be relevant to the business question you’re investigating. If you can’t think of why a column may be useful, it may not be worth including it.
-End result will be three cleaned data set :
+| Rank | Category | Popularity score |
+|---:|---|---:|
+| 1 | Animals | 2,985 |
+| 2 | Science | 2,875 |
+| 3 | Technology | 2,651 |
+| 4 | Travel | 2,600 |
+| 5 | Fitness | 2,595 |
 
-Reaction Types
-Reactions
-Content
-Data Modelling:
-Create a final data set by merging 3 tables
+The [presentation](PowerPoint%20presentation%20%281%29.pptx) shows a different top five, led by Technology. Its numbers do not come from this workbook, so use the table above.
 
-End result will be one spreadsheet
+## Tools
 
-A cleaned dataset
-Top 5 categories
-Cleaned Data set:
-So, the cleaned data set after data modelling & data cleaning : Cleaned Dataset
+| Tool | What it was used for |
+|---|---|
+| Microsoft Excel | Cleaning, joining and totals |
+| PowerPoint | Charts and the client presentation |
 
-Task - 3
-Data Visualization and Storytelling:
-Make the Powerpoint presentation as per the given template
+## Steps
 
-Charts Involved :
+1. **Understood the brief** and picked the tables that answer the question: content, reactions and reaction types.
+2. **Cleaned the data:** removed rows with missing values and columns that were not needed.
+3. **Joined three tables** into one, so each reaction has a category and a score.
+4. **Ranked the categories** by total score.
+5. **Presented the result** to the client.
 
-Pie Chart
-Bar Chart
-Powerpoint Presentation : PPT
-Task - 4
-Present to the Client:
-Present your powerpoint presentation to the client and deliver the insights of your analysis
+## Problems found
+
+| Problem | Solution |
+|---|---|
+| The same category is spelled in several ways. The workbook has 25 spellings for 16 categories | The table above ignores capitals and quotation marks when adding up |
+| The presentation and workbook disagree | Recalculated from the workbook. The presentation still needs to be redone |
+
+## About this page
+
+This is a 2025 learning project. The README was redrafted in December 2026 with an AI assistant (Claude), which checked it against the files in this repository.
